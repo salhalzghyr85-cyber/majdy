@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SkyWay Travel - وكالة سفر</title>
+<link rel="stylesheet" href="../css/style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script defer src="../js/main.js"></script>
+</head>
+<body>
+  
+<header>
+  <div class="topbar container">
+    <div class="logo"><i class="fa-solid fa-suitcase-rolling"></i> SkyWay Travel</div>
+    <nav aria-label="روابط الموقع">
+      <ul>
+        <li><a href="../index.html">الرئيسية</a></li>
+        <li><a href="destinations.html">الوجهات</a></li>
+        <li><a href="packages.html">الباقات</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+        <li><a href="account.html">الحساب</a></li>
+        <li><a href="about.html">آخر</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    <h2>تواصل معنا</h2>
+    <section class="flex">
+      <article class="card form-card">
+        <h3><i class="fa-regular fa-envelope"></i> أرسل رسالة</h3>
+        <form class="needs-validation" action="#" method="post" novalidate>
+          <div class="form-row">
+            <div>
+              <label>الاسم الكامل</label>
+              <input type="text" name="name" required minlength="3" placeholder="اسمك الكامل">
+            </div>
+            <div>
+              <label>البريد الإلكتروني</label>
+              <input type="email" name="email" required placeholder="example@mail.com">
+            </div>
+          </div>
+          <div class="form-row">
+            <div>
+              <label>رقم الهاتف</label>
+              <input type="tel" name="phone" pattern="^[0-9\-\+ ]{7,15}$" placeholder="+967-XXXXXXXXX">
+            </div>
+            <div>
+              <label>الوجهة المفضلة</label>
+              <select name="destination" required>
+                <option value="">اختر وجهة</option>
+                <option>باريس</option>
+                <option>بالي</option>
+                <option>القاهرة</option>
+                
+              </select>
+            </div>
+          </div>
+          <div>
+            <label>رسالتك</label>
+            <textarea name="message" rows="4" required></textarea>
+          </div>
+          <div class="form-actions" style="margin-top:10px;">
+            <button class="btn primary" type="submit">إرسال</button>
+            <button class="btn" type="reset">مسح</button>
+          </div>
+        </form>
+      </article>
+      <aside>
+        <h3>معلومات التواصل</h3>
+        <p><i class="fa-solid fa-location-dot"></i> غزة - فلسطين</p>
+        <p><i class="fa-solid fa-phone"></i> 1700-000-000</p>
+        <p><i class="fa-regular fa-clock"></i> السبت - الخميس 9:00–17:00</p>
+      </aside>
+    </section>
+  </main>
+  
+<footer>
+  <div class="container footer-grid">
+    <section>
+      <h3>SkyWay Travel</h3>
+      <p>نرتب رحلات الأحلام إلى أفضل الوجهات حول العالم مع أسعار تنافسية وخدمة موثوقة.</p>
+      <div class="social">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </section>
+    <section>
+      <h4>روابط سريعة</h4>
+      <ul>
+        <li><a href="packages.html">عروض الشهر</a></li>
+        <li><a href="destinations.html">أفضل الوجهات</a></li>
+        <li><a href="contact.html">الدعم الفني</a></li>
+      </ul>
+    </section>
+    <aside>
+      <h4>اشترك بالنشرة</h4>
+      <form class="needs-validation">
+        <input type="email" placeholder="بريدك الإلكتروني" required>
+        <div class="form-actions" style="margin-top:10px;">
+          <button class="btn" type="submit">اشتراك</button>
+        </div>
+      </form>
+    </aside>
+  </div>
+  <div class="container" style="margin-top:14px; font-size:14px;">© 2025 جميع الحقوق محفوظة</div>
+</footer>
+
+</body>
+</html>
